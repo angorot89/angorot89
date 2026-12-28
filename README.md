@@ -1,7 +1,15 @@
-<img src="./assets/atlas.svg" width="100%" alt="Amine Amraoui · Software developer">
+<p align="center">
+  <img src="./assets/treehouse.webp" width="100%" alt="Amine’s pixel art hideout. A green elf codes by lantern light while a ginger cat sleeps beside him.">
+</p>
 
-I build web apps and computer vision tools, mostly with **Python** and **TypeScript**.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-night.svg">
+    <img src="./assets/hello-day.svg" width="282" alt="Hey, I’m Amine">
+  </picture>
+</p>
 
-I’m working on **[PeakSift AI](https://github.com/angorot89/PeakSift-AI)**. It helps creators find the few seconds worth sharing in a long recording, then trim them into a short video.
-
-<sub>Arabic &nbsp; · &nbsp; English &nbsp; · &nbsp; French &nbsp; · &nbsp; Chinese</sub>
+<p align="center">
+  I build web apps and video tools with Python and TypeScript.<br>
+  Right now I’m working on <a href="https://github.com/angorot89/PeakSift-AI"><strong>PeakSift AI</strong></a>, a way to find the best moments in long videos.
+</p>
