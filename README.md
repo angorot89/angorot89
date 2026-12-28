@@ -14,5 +14,22 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-night.svg">
+    <img src="./assets/work-day.svg" width="202" alt="Current work">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/l7anout.webp" width="396" alt="L7anout 3D — Step inside a Moroccan corner shop and browse in 3D.">
+  &nbsp;
+  <a href="https://github.com/angorot89/PeakSift-AI"><img src="./assets/peaksift.webp" width="396" alt="PeakSift AI — Find highlights in long videos and turn them into shorts."></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/angorot89/angorot89/profile-art/snake.svg" width="100%" alt="A golden snake eats the green squares on my GitHub contribution calendar.">
+</p>
+
+<p align="center">
   <a href="https://github.com/angorot89?tab=repositories"><sub><strong>Explore my repositories ↗</strong></sub></a>
 </p>
