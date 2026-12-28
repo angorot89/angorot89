@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title detail">
+<title id="title">Amine Amraoui</title>
+<desc id="detail">Software developer. The sun sets over terracotta rooftops in the Atlas Mountains.</desc>
+<defs>
+  <clipPath id="paper"><rect width="1120" height="300" rx="20"/></clipPath>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff6e5"/><stop offset="1" stop-color="#ffe8c8"/></linearGradient>
+  <linearGradient id="light"><stop stop-color="#fff6e6"/><stop offset="1" stop-color="#fff6e6" stop-opacity="0"/></linearGradient>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise" baseFrequency=".57" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <g id="cypress" fill="#443e32"><path d="M0 0C-6 0-7-8-6-23C-4-40-3-59 0-65C3-59 6-39 7-19C7-6 5 0 0 0"/><path d="M-1 -8h2v16h-2z"/></g>
+  <g id="arch"><path d="M0 0v-18q0-7 7-11q7 4 7 11V0" fill="#60362b"/></g>
+</defs>
+<g clip-path="url(#paper)">
+  <path fill="url(#sky)" d="M0 0h1120v300H0z"/>
+  <circle cx="880" cy="114" r="64" fill="#e87d47"/>
+  <path fill="#f4c697" d="M400 296L570 236 622 208 659 201 697 177 708 179 752 151 787 162 829 135 854 148 881 154 914 129 934 137 1000 92 1015 99 1055 77 1120 109V300H400Z"/>
+  <path fill="#dfa175" d="M427 300L551 276 641 235 706 221 770 186 801 181 851 161 924 185 967 151 991 153 1046 115 1067 119 1120 89V300Z"/>
+  <path fill="#bf7451" d="M512 300Q632 271 715 241Q827 194 907 196L1007 162L1054 155L1120 123V300Z"/>
+  <path fill="#985237" d="M642 300L735 270 809 256 895 217 956 191 1033 185 1120 152V300Z"/>
+  <use href="#cypress" transform="translate(987 190) scale(.87)"/>
+  <use href="#cypress" transform="translate(1000 187) scale(1.1)"/>
+  <path fill="#cf7950" d="M923 221V161L961 157 964 220Z"/><path fill="#894128" d="M961 157L979 164V218H961Z"/>
+  <path fill="#f9b776" d="M919 159L962 154 980 162V166L961 159 919 164Z"/>
+  <path fill="#64372b" d="M935 175h5v10h-5zm12-1h5v10h-5z"/>
+  <path fill="#ed9a60" d="M860 256V198L924 196V260Z"/><path fill="#ae5939" d="M924 196L945 204V257H924Z"/>
+  <path fill="#ffbf7a" d="M857 195L925 193V198L857 201Z"/>
+  <path fill="#68382c" d="M872 212h7v12h-7zm15 0h7v12h-7z"/>
+  <path fill="#733d2c" d="M810 300L894 244 971 218 1020 194 1120 179V300Z"/>
+  <path fill="#c46b43" d="M906 270V216L970 211V277Z"/><path fill="#904229" d="M970 211L994 220V262H970Z"/>
+  <path fill="#ffa767" d="M903 213L971 208 995 217V221L970 213 903 218Z"/>
+  <use href="#arch" x="916" y="253"/><use href="#arch" x="936" y="253"/>
+  <path fill="#e38a51" d="M978 245V188L1036 181V245Z"/><path fill="#9a482c" d="M1036 181L1062 193V244H1036Z"/>
+  <path fill="#ffb572" d="M975 186L1037 178V183L975 191Z"/>
+  <path fill="#613729" d="M989 199h7v10h-7zm15-2h7v10h-7zm15-1h7v10h-7z"/>
+  <path fill="#87472d" d="M1120 177L1070 186 1051 223 990 227 959 254 850 275 800 300H1120Z"/>
+  <use href="#cypress" transform="translate(1068 232) scale(1.4)"/>
+  <use href="#cypress" transform="translate(1090 232) scale(1.86)"/>
+  <use href="#cypress" transform="translate(1111 239) scale(1.12)"/>
+  <use href="#cypress" transform="translate(839 263) scale(.86)"/>
+  <use href="#cypress" transform="translate(824 268) scale(1.19)"/>
+  <path fill="#573b2b" d="M700 300C829 251 958 260 1034 231L1120 210V300Z"/>
+  <path fill="#3a3027" d="M855 300Q915 282 975 272T1120 230V300Z"/>
+  <path fill="none" stroke="#704638" stroke-width="2.5" stroke-linecap="round" d="M716 103q9-1 15 5q3-9 13-11m13-21q7-2 12 3q4-7 11-8m-8 38q6-1 10 3q2-5 8-6"/>
+  <path fill="url(#light)" d="M0 0H760V300H0z"/>
+  <path filter="url(#grain)" opacity=".14" d="M0 0h1120v300H0z"/>
+  <text x="56" y="151" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="-3.6" fill="#39271f">Amine <tspan font-style="italic">Amraoui</tspan></text>
+  <text x="61" y="201" font-family="system-ui, sans-serif" font-size="22" letter-spacing="2.8" font-weight="500" fill="#81482e">SOFTWARE DEVELOPER</text>
+</g>
+</svg>
