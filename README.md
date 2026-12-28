@@ -10,6 +10,9 @@
 </p>
 
 <p align="center">
-  I build web apps and video tools with Python and TypeScript.<br>
-  Right now I’m working on <a href="https://github.com/angorot89/PeakSift-AI"><strong>PeakSift AI</strong></a>, a way to find the best moments in long videos.
+  Sometimes I build something I need. Sometimes I just want to see if I can.
+</p>
+
+<p align="center">
+  <a href="https://github.com/angorot89?tab=repositories"><sub><strong>Explore my repositories ↗</strong></sub></a>
 </p>
